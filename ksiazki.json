@@ -1,0 +1,402 @@
+[
+  {
+    "id": 1,
+    "tytul": "Hobbit, czyli tam i z powrotem",
+    "autor": "J.R.R. Tolkien",
+    "rok": 1937,
+    "gatunek": "fantasy",
+    "kraj": "Wielka Brytania",
+    "seria": null,
+    "opis": "Hobbit, który nie lubi przygód, wyrusza z krasnoludami po skarb pilnowany przez smoka."
+  },
+  {
+    "id": 2,
+    "tytul": "Drużyna Pierścienia",
+    "autor": "J.R.R. Tolkien",
+    "rok": 1954,
+    "gatunek": "fantasy",
+    "kraj": "Wielka Brytania",
+    "seria": "Władca Pierścieni",
+    "opis": "Frodo dostaje pierścień, którego nie da się po prostu wyrzucić, i musi go zanieść tam, gdzie powstał."
+  },
+  {
+    "id": 3,
+    "tytul": "Harry Potter i Kamień Filozoficzny",
+    "autor": "J.K. Rowling",
+    "rok": 1997,
+    "gatunek": "fantasy",
+    "kraj": "Wielka Brytania",
+    "seria": "Harry Potter",
+    "opis": "Chłopiec spod schodów dowiaduje się, że jest czarodziejem, i trafia do szkoły magii."
+  },
+  {
+    "id": 4,
+    "tytul": "Ostatnie życzenie",
+    "autor": "Andrzej Sapkowski",
+    "rok": 1993,
+    "gatunek": "fantasy",
+    "kraj": "Polska",
+    "seria": "Wiedźmin",
+    "opis": "Opowiadania o Geralcie z Rivii, który zabija potwory za pieniądze, choć ludzie bywają gorsi."
+  },
+  {
+    "id": 5,
+    "tytul": "Gra o tron",
+    "autor": "George R.R. Martin",
+    "rok": 1996,
+    "gatunek": "fantasy",
+    "kraj": "USA",
+    "seria": "Pieśń Lodu i Ognia",
+    "opis": "Kilka rodów walczy o Żelazny Tron, a za murem na północy budzi się coś znacznie groźniejszego."
+  },
+  {
+    "id": 6,
+    "tytul": "Lew, czarownica i stara szafa",
+    "autor": "C.S. Lewis",
+    "rok": 1950,
+    "gatunek": "fantasy",
+    "kraj": "Wielka Brytania",
+    "seria": "Opowieści z Narnii",
+    "opis": "Czwórka rodzeństwa przechodzi przez szafę do krainy, w której od stu lat trwa zima."
+  },
+  {
+    "id": 7,
+    "tytul": "Diuna",
+    "autor": "Frank Herbert",
+    "rok": 1965,
+    "gatunek": "sci-fi",
+    "kraj": "USA",
+    "seria": "Kroniki Diuny",
+    "opis": "Młody książę trafia na pustynną planetę, od której zależy cały wszechświat."
+  },
+  {
+    "id": 8,
+    "tytul": "Solaris",
+    "autor": "Stanisław Lem",
+    "rok": 1961,
+    "gatunek": "sci-fi",
+    "kraj": "Polska",
+    "seria": null,
+    "opis": "Naukowcy na stacji badawczej próbują zrozumieć ocean, który zdaje się czytać ich wspomnienia."
+  },
+  {
+    "id": 9,
+    "tytul": "Autostopem przez Galaktykę",
+    "autor": "Douglas Adams",
+    "rok": 1979,
+    "gatunek": "sci-fi",
+    "kraj": "Wielka Brytania",
+    "seria": "Autostopem przez Galaktykę",
+    "opis": "Ziemia zostaje zburzona pod budowę drogi, a jedyny ocalały Anglik rusza w kosmos w szlafroku."
+  },
+  {
+    "id": 10,
+    "tytul": "Marsjanin",
+    "autor": "Andy Weir",
+    "rok": 2011,
+    "gatunek": "sci-fi",
+    "kraj": "USA",
+    "seria": null,
+    "opis": "Astronauta zostaje sam na Marsie i musi przeżyć dzięki nauce, taśmie klejącej i poczuciu humoru."
+  },
+  {
+    "id": 11,
+    "tytul": "Metro 2033",
+    "autor": "Dmitry Glukhovsky",
+    "rok": 2005,
+    "gatunek": "sci-fi",
+    "kraj": "Rosja",
+    "seria": "Metro",
+    "opis": "Po wojnie atomowej ludzie żyją w tunelach moskiewskiego metra, a każda stacja to osobne państwo."
+  },
+  {
+    "id": 12,
+    "tytul": "Rok 1984",
+    "autor": "George Orwell",
+    "rok": 1949,
+    "gatunek": "dystopia",
+    "kraj": "Wielka Brytania",
+    "seria": null,
+    "opis": "Państwo widzi wszystko, a jeden urzędnik postanawia prowadzić zakazany pamiętnik."
+  },
+  {
+    "id": 13,
+    "tytul": "Nowy wspaniały świat",
+    "autor": "Aldous Huxley",
+    "rok": 1932,
+    "gatunek": "dystopia",
+    "kraj": "Wielka Brytania",
+    "seria": null,
+    "opis": "Społeczeństwo, w którym wszyscy są szczęśliwi, bo nikt nie ma wyboru."
+  },
+  {
+    "id": 14,
+    "tytul": "451 stopni Fahrenheita",
+    "autor": "Ray Bradbury",
+    "rok": 1953,
+    "gatunek": "dystopia",
+    "kraj": "USA",
+    "seria": null,
+    "opis": "Strażak, którego praca polega na paleniu książek, zaczyna je czytać."
+  },
+  {
+    "id": 15,
+    "tytul": "Igrzyska śmierci",
+    "autor": "Suzanne Collins",
+    "rok": 2008,
+    "gatunek": "dystopia",
+    "kraj": "USA",
+    "seria": "Igrzyska śmierci",
+    "opis": "Nastolatka zgłasza się do śmiertelnych igrzysk zamiast młodszej siostry."
+  },
+  {
+    "id": 16,
+    "tytul": "Droga",
+    "autor": "Cormac McCarthy",
+    "rok": 2006,
+    "gatunek": "dystopia",
+    "kraj": "USA",
+    "seria": null,
+    "opis": "Ojciec i syn idą przez spalony świat w stronę morza."
+  },
+  {
+    "id": 17,
+    "tytul": "Lśnienie",
+    "autor": "Stephen King",
+    "rok": 1977,
+    "gatunek": "horror",
+    "kraj": "USA",
+    "seria": null,
+    "opis": "Rodzina zostaje na zimę sama w hotelu w górach, który ma własne plany."
+  },
+  {
+    "id": 18,
+    "tytul": "To",
+    "autor": "Stephen King",
+    "rok": 1986,
+    "gatunek": "horror",
+    "kraj": "USA",
+    "seria": null,
+    "opis": "Grupa przyjaciół wraca po latach do miasteczka, w którym co 27 lat znikają dzieci."
+  },
+  {
+    "id": 19,
+    "tytul": "Frankenstein",
+    "autor": "Mary Shelley",
+    "rok": 1818,
+    "gatunek": "horror",
+    "kraj": "Wielka Brytania",
+    "seria": null,
+    "opis": "Naukowiec ożywia stworzenie, a potem ucieka od odpowiedzialności za nie."
+  },
+  {
+    "id": 20,
+    "tytul": "Drakula",
+    "autor": "Bram Stoker",
+    "rok": 1897,
+    "gatunek": "horror",
+    "kraj": "Irlandia",
+    "seria": null,
+    "opis": "Młody prawnik jedzie do Transylwanii sprzedać dom hrabiemu, który nie lubi słońca."
+  },
+  {
+    "id": 21,
+    "tytul": "Morderstwo w Orient Expressie",
+    "autor": "Agatha Christie",
+    "rok": 1934,
+    "gatunek": "kryminał",
+    "kraj": "Wielka Brytania",
+    "seria": "Herkules Poirot",
+    "opis": "Pociąg utknął w śniegu, w przedziale leży ofiara, a każdy pasażer ma alibi."
+  },
+  {
+    "id": 22,
+    "tytul": "Pies Baskerville'ów",
+    "autor": "Arthur Conan Doyle",
+    "rok": 1902,
+    "gatunek": "kryminał",
+    "kraj": "Wielka Brytania",
+    "seria": "Sherlock Holmes",
+    "opis": "Sherlock Holmes bada legendę o piekielnym psie, który poluje na jedną rodzinę."
+  },
+  {
+    "id": 23,
+    "tytul": "Mężczyźni, którzy nienawidzą kobiet",
+    "autor": "Stieg Larsson",
+    "rok": 2005,
+    "gatunek": "kryminał",
+    "kraj": "Szwecja",
+    "seria": "Millennium",
+    "opis": "Dziennikarz i hakerka szukają dziewczyny, która zaginęła czterdzieści lat temu."
+  },
+  {
+    "id": 24,
+    "tytul": "Ojciec chrzestny",
+    "autor": "Mario Puzo",
+    "rok": 1969,
+    "gatunek": "kryminał",
+    "kraj": "USA",
+    "seria": null,
+    "opis": "Książka, na podstawie której powstał film. Rodzina mafijna i syn, który miał być z boku."
+  },
+  {
+    "id": 25,
+    "tytul": "Kod Leonarda da Vinci",
+    "autor": "Dan Brown",
+    "rok": 2003,
+    "gatunek": "thriller",
+    "kraj": "USA",
+    "seria": "Robert Langdon",
+    "opis": "Profesor symboli w jedną noc rozwiązuje zagadkę ukrytą w obrazach i kościołach."
+  },
+  {
+    "id": 26,
+    "tytul": "Milczenie owiec",
+    "autor": "Thomas Harris",
+    "rok": 1988,
+    "gatunek": "thriller",
+    "kraj": "USA",
+    "seria": "Hannibal Lecter",
+    "opis": "Młoda agentka FBI prosi o pomoc uwięzionego psychiatrę, żeby złapać seryjnego mordercę."
+  },
+  {
+    "id": 27,
+    "tytul": "Zaginiona dziewczyna",
+    "autor": "Gillian Flynn",
+    "rok": 2012,
+    "gatunek": "thriller",
+    "kraj": "USA",
+    "seria": null,
+    "opis": "W piątą rocznicę ślubu żona znika, a wszystkie tropy prowadzą do męża."
+  },
+  {
+    "id": 28,
+    "tytul": "Hrabia Monte Christo",
+    "autor": "Alexandre Dumas",
+    "rok": 1844,
+    "gatunek": "przygodowa",
+    "kraj": "Francja",
+    "seria": null,
+    "opis": "Niewinnie uwięziony marynarz ucieka z twierdzy i latami przygotowuje zemstę."
+  },
+  {
+    "id": 29,
+    "tytul": "Wyspa skarbów",
+    "autor": "Robert Louis Stevenson",
+    "rok": 1883,
+    "gatunek": "przygodowa",
+    "kraj": "Wielka Brytania",
+    "seria": null,
+    "opis": "Chłopak znajduje mapę skarbu i płynie po niego statkiem pełnym piratów."
+  },
+  {
+    "id": 30,
+    "tytul": "W 80 dni dookoła świata",
+    "autor": "Jules Verne",
+    "rok": 1872,
+    "gatunek": "przygodowa",
+    "kraj": "Francja",
+    "seria": null,
+    "opis": "Dżentelmen zakłada się, że objedzie świat w 80 dni, i rusza tego samego wieczoru."
+  },
+  {
+    "id": 31,
+    "tytul": "Robinson Crusoe",
+    "autor": "Daniel Defoe",
+    "rok": 1719,
+    "gatunek": "przygodowa",
+    "kraj": "Wielka Brytania",
+    "seria": null,
+    "opis": "Rozbitek przez lata buduje sobie życie na bezludnej wyspie."
+  },
+  {
+    "id": 32,
+    "tytul": "Mały Książę",
+    "autor": "Antoine de Saint-Exupéry",
+    "rok": 1943,
+    "gatunek": "klasyka",
+    "kraj": "Francja",
+    "seria": null,
+    "opis": "Pilot na pustyni spotyka chłopca z małej planety, który pyta o rzeczy ważne."
+  },
+  {
+    "id": 33,
+    "tytul": "Zbrodnia i kara",
+    "autor": "Fiodor Dostojewski",
+    "rok": 1866,
+    "gatunek": "klasyka",
+    "kraj": "Rosja",
+    "seria": null,
+    "opis": "Student popełnia morderstwo, przekonany, że wolno mu więcej niż innym."
+  },
+  {
+    "id": 34,
+    "tytul": "Mistrz i Małgorzata",
+    "autor": "Michaił Bułhakow",
+    "rok": 1967,
+    "gatunek": "klasyka",
+    "kraj": "Rosja",
+    "seria": null,
+    "opis": "Diabeł z orszakiem odwiedza Moskwę i wywraca życie mieszkańców do góry nogami."
+  },
+  {
+    "id": 35,
+    "tytul": "Wielki Gatsby",
+    "autor": "F. Scott Fitzgerald",
+    "rok": 1925,
+    "gatunek": "klasyka",
+    "kraj": "USA",
+    "seria": null,
+    "opis": "Tajemniczy milioner urządza wielkie przyjęcia dla jednej osoby po drugiej stronie zatoki."
+  },
+  {
+    "id": 36,
+    "tytul": "Folwark zwierzęcy",
+    "autor": "George Orwell",
+    "rok": 1945,
+    "gatunek": "klasyka",
+    "kraj": "Wielka Brytania",
+    "seria": null,
+    "opis": "Zwierzęta przejmują farmę, a po czasie niektóre okazują się równiejsze od innych."
+  },
+  {
+    "id": 37,
+    "tytul": "Władca much",
+    "autor": "William Golding",
+    "rok": 1954,
+    "gatunek": "klasyka",
+    "kraj": "Wielka Brytania",
+    "seria": null,
+    "opis": "Chłopcy po katastrofie samolotu zostają sami na wyspie i próbują stworzyć zasady."
+  },
+  {
+    "id": 38,
+    "tytul": "Lalka",
+    "autor": "Bolesław Prus",
+    "rok": 1890,
+    "gatunek": "klasyka",
+    "kraj": "Polska",
+    "seria": null,
+    "opis": "Kupiec Wokulski robi majątek, żeby zdobyć arystokratkę, która go nie zauważa."
+  },
+  {
+    "id": 39,
+    "tytul": "Quo vadis",
+    "autor": "Henryk Sienkiewicz",
+    "rok": 1896,
+    "gatunek": "klasyka",
+    "kraj": "Polska",
+    "seria": null,
+    "opis": "Rzym za Nerona, rzymski żołnierz i chrześcijanka, której wiara wydaje mu się szaleństwem."
+  },
+  {
+    "id": 40,
+    "tytul": "Buszujący w zbożu",
+    "autor": "J.D. Salinger",
+    "rok": 1951,
+    "gatunek": "klasyka",
+    "kraj": "USA",
+    "seria": null,
+    "opis": "Nastolatek wyrzucony ze szkoły włóczy się po Nowym Jorku i nie znosi fałszu dorosłych."
+  }
+]
