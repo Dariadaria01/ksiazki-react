@@ -75,7 +75,9 @@ h1{
   border: 1px solid var(--kolor-obramowania);
    padding: 5px;
    border-radius: 5px;
-   width: 250px
+   width: 250px;
+  color: var(--kolor-tekstu);
+
 }
 .gatunek{
  background-color:white;
