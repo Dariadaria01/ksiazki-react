@@ -48,60 +48,76 @@ setBlad(true)
   setCzyLaduje(false)
 })
 }, []);
-return(
+return (
   <div>
-    <h1>Moje książki</h1>
-    <div className="controls">
-
-<input className='search'
-placeholder='Szukaj tytułu lub autora...'
-  type="text"
-  value={szukanaFraza}
-  onChange={(e) => {
-    setSzukanaFraza(e.target.value)
-  }}
-/>
-<select className='gatunek'
-onChange={(e) => {
-setWybranyGatunek(e.target.value)
-}}
->
-  <option value ="wszystkie">Wszystkie</option>
-  {unikalneGatunki.map((gatunek) => (
-<option key={gatunek} value={gatunek}>{gatunek}</option>
-  ))}
-
-</select>
-<select className='sortowanieKryterium'
-value={kryteriumSortowania}
-onChange={(e) => {
-  setKryteriumSortowania(e.target.value)
-  
-}}
->
-  <option value="rok">Rok</option>
-  <option value="tytul">Tytuł</option>
-</select>
-<select className='sortowanieKierunek'
-value={kierunekSortowania}
-onChange={(e) => {
-  setKierunekSortowania(e.target.value)
-}}
->
-<option value="rosnaco">Rosnąco</option>
-<option value="malejaco">Malejąco</option>
-</select>
-</div>
-    <ul className="books-list">
+    <h1 className='text-gray-100'>Moje książki</h1>
+    <div className='controls'>
+    
+      <label htmlFor ='wyszukiwarka' className='szukaj'>Szukaj</label>
+      <input
+      id='wyszukiwarka'
+        className='search'
+        placeholder='Szukaj tytułu lub autora...'
+        type='text'
+        value={szukanaFraza}
+        onChange={(e) => {
+          setSzukanaFraza(e.target.value);
+        }}
+      />
+      <label htmlFor='gatunek'>Gatunek</label>
+      <select
+      id="gatunek"
+        className='gatunek'
+        onChange={(e) => {
+          setWybranyGatunek(e.target.value);
+        }}
+      >
+        <option value='wszystkie'>Wszystkie</option>
+        {unikalneGatunki.map((gatunek) => (
+          <option key={gatunek} value={gatunek}>
+            {gatunek}
+          </option>
+        ))}
+      </select>
+      <label htmlFor='sortowanieKryterium'>Sortuj według</label>
+      <select
+      id="sortowanieKryterium"
+        className='sortowanieKryterium'
+        value={kryteriumSortowania}
+        onChange={(e) => {
+          setKryteriumSortowania(e.target.value);
+        }}
+      >
+        <option value='rok'>Rok</option>
+        <option value='tytul'>Tytuł</option>
+      </select>
+      <label htmlFor='sortowanieKierunek'>Kierunek</label>
+      <select
+      id='sortowanieKierunek'
+        className='sortowanieKierunek'
+        value={kierunekSortowania}
+        onChange={(e) => {
+          setKierunekSortowania(e.target.value);
+        }}
+      >
+        <option value='rosnaco'>Rosnąco</option>
+        <option value='malejaco'>Malejąco</option>
+      </select>
+    </div>
+    <ul className='books-list'>
       {czyLaduje && <li>Dane się ładują</li>}
       {!czyLaduje && blad && <li>Dane się nie załadowały</li>}
-      {!czyLaduje && !blad && przefiltrowaneKsiazki.length === 0 && <li>Nie znaleziono ksiazek</li>}
-      {!czyLaduje && !blad && sortowanie.map((ksiazka)=>
-        <BookCard key={ksiazka.id} ksiazka={ksiazka}/>)}
+      {!czyLaduje && !blad && przefiltrowaneKsiazki.length === 0 && (
+        <li>Nie znaleziono ksiazek</li>
+      )}
+      {!czyLaduje &&
+        !blad &&
+        sortowanie.map((ksiazka) => (
+          <BookCard key={ksiazka.id} ksiazka={ksiazka} />
+        ))}
     </ul>
   </div>
-  
-)
+);
 
 }
 function BookCard(props){
