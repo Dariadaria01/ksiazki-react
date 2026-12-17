@@ -17,7 +17,7 @@ Aplikacja została zaprojektowana z myślą o prostym i wygodnym przeglądaniu z
 - REACT
 - CSS
 - JAVASCRIPT
-- - VITE
+- VITE
 
 ## Uruchomienie projektu lokalnie
 
