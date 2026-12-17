@@ -50,12 +50,14 @@ setBlad(true)
 }, []);
 return (
   <div>
-    <h1 className='text-gray-100'>Moje książki</h1>
+    <h1 className='text-white text-4xl text-center mb-[20px] mt-[20px]
+ '>Moje książki</h1>
     <div className='controls'>
-    
-      <label htmlFor ='wyszukiwarka' className='szukaj'>Szukaj</label>
+      <label htmlFor='wyszukiwarka' className='szukaj'>
+        Szukaj
+      </label>
       <input
-      id='wyszukiwarka'
+        id='wyszukiwarka'
         className='search'
         placeholder='Szukaj tytułu lub autora...'
         type='text'
@@ -66,7 +68,7 @@ return (
       />
       <label htmlFor='gatunek'>Gatunek</label>
       <select
-      id="gatunek"
+        id='gatunek'
         className='gatunek'
         onChange={(e) => {
           setWybranyGatunek(e.target.value);
@@ -81,7 +83,7 @@ return (
       </select>
       <label htmlFor='sortowanieKryterium'>Sortuj według</label>
       <select
-      id="sortowanieKryterium"
+        id='sortowanieKryterium'
         className='sortowanieKryterium'
         value={kryteriumSortowania}
         onChange={(e) => {
@@ -93,7 +95,7 @@ return (
       </select>
       <label htmlFor='sortowanieKierunek'>Kierunek</label>
       <select
-      id='sortowanieKierunek'
+        id='sortowanieKierunek'
         className='sortowanieKierunek'
         value={kierunekSortowania}
         onChange={(e) => {
@@ -104,7 +106,7 @@ return (
         <option value='malejaco'>Malejąco</option>
       </select>
     </div>
-    <ul className='books-list'>
+    <ul className="flex flex-row flex-wrap gap-5 justify-center list-none pt-[15px] max-[600px]:gap-3 px-[10px]">
       {czyLaduje && <li>Dane się ładują</li>}
       {!czyLaduje && blad && <li>Dane się nie załadowały</li>}
       {!czyLaduje && !blad && przefiltrowaneKsiazki.length === 0 && (
@@ -122,7 +124,7 @@ return (
 }
 function BookCard(props){
 return(
-  <li className="book-card">
+  <li className="w-[220px] shrink-0 min-h-[200px] bg-[var(--kolor-kafelka)] p-[15px] box-border rounded-[15px] mt-[20px]  max-[600px]:flex-[0_0_calc((100%-12px)/2)]  ">
     <h2>{props.ksiazka.tytul}</h2>
         <p className='book-info'>{props.ksiazka.autor}</p>
         <p className='book-info'>{props.ksiazka.rok}</p>

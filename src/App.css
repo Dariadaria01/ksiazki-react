@@ -53,7 +53,7 @@ justify-content: center;
 
 }
 
-.book-card{
+/* .book-card{
   margin-top: 20px;
  width: 220px;
     flex-shrink: 0;
@@ -64,13 +64,14 @@ min-height: 200px;
   border-radius: 10px;
   box-sizing: border-box;
 
-}
+} */
 h2{
   color: var(--kolor-tekstu);
 }
-h1{
+
+/* h1{
   color: var(--kolor-tekstu);
-}
+} */
 .book-info{
   color: var(--kolor-tekstu-dodatkowego);
 }
@@ -133,7 +134,7 @@ text-align: center;
 .sortowanieKierunek {
   width: 25%;
 }
-.books-list {
+/* .books-list {
   display: flex;
     flex-wrap: wrap;
     justify-content: space-between;
@@ -141,7 +142,7 @@ text-align: center;
     padding: 5px;
     margin: 10px;
     
-}
+} */
 
  .books-list .book-card{
 
