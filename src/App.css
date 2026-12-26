@@ -12,7 +12,7 @@
   .gatunek,
   .sortowanieKryterium,
   .sortowanieKierunek {
-       color: var(--kolor-tekstu-pol);
+       color: var(--kolor-tekstu);
   background-color: white;
 }
 
@@ -84,7 +84,7 @@ h2{
   border: 1px solid var(--kolor-obramowania);
    padding: 5px;
    border-radius: 5px;
-   width: 250px;
+   /* width: 250px; */
   color: var(--kolor-tekstu);
 
 }
@@ -125,15 +125,15 @@ text-align: center;
   color: var(--kolor-tekstu);
   
 }
-  .search {
+  /* .search {
     width: 85%;
     
-  }
-.gatunek,
+  } */
+/* .gatunek,
 .sortowanieKryterium,
 .sortowanieKierunek {
   width: 25%;
-}
+} */
 /* .books-list {
   display: flex;
     flex-wrap: wrap;
@@ -153,7 +153,7 @@ flex: 0 0 calc((100% - 12px) / 2);
  
 }
 } 
-.controls{
+/* .controls{
   display: flex;
   justify-content: center;
    align-items: center;
@@ -161,7 +161,7 @@ flex: 0 0 calc((100% - 12px) / 2);
   color: var(--kolor-tekstu);
 
   
-}
+} */
 .hero {
   position: relative;
 

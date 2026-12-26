@@ -50,15 +50,14 @@ setBlad(true)
 }, []);
 return (
   <div>
-    <h1 className='text-white text-4xl text-center mb-[20px] mt-[20px]
+    <h1 className='text-[var(--kolor-tekstu)] text-4xl text-center mb-[20px] mt-[20px]
  '>Moje książki</h1>
-    <div className='controls'>
-      <label htmlFor='wyszukiwarka' className='szukaj'>
+<div className='flex flex-col items-center justify-center gap-2 text-[var(--kolor-tekstu)] min-[1025px]:flex-row min-[1025px]:flex-wrap'>      <label htmlFor='wyszukiwarka' className='szukaj'>
         Szukaj
       </label>
       <input
         id='wyszukiwarka'
-        className='search'
+        className='search w-[45%] max-w-[320px] min-[601px]:w-[280px] min-[1025px]:w-[250px]'
         placeholder='Szukaj tytułu lub autora...'
         type='text'
         value={szukanaFraza}
@@ -69,7 +68,7 @@ return (
       <label htmlFor='gatunek'>Gatunek</label>
       <select
         id='gatunek'
-        className='gatunek'
+        className='gatunek w-[25%] min-[601px]:w-[160px] min-[1025px]:w-auto'
         onChange={(e) => {
           setWybranyGatunek(e.target.value);
         }}
@@ -84,7 +83,7 @@ return (
       <label htmlFor='sortowanieKryterium'>Sortuj według</label>
       <select
         id='sortowanieKryterium'
-        className='sortowanieKryterium'
+        className='sortowanieKryterium w-[25%] min-[601px]:w-[160px] min-[1025px]:w-auto '
         value={kryteriumSortowania}
         onChange={(e) => {
           setKryteriumSortowania(e.target.value);
@@ -93,10 +92,10 @@ return (
         <option value='rok'>Rok</option>
         <option value='tytul'>Tytuł</option>
       </select>
-      <label htmlFor='sortowanieKierunek'>Kierunek</label>
+      <label htmlFor='sortowanieKierunek '>Kierunek</label>
       <select
         id='sortowanieKierunek'
-        className='sortowanieKierunek'
+        className='sortowanieKierunek w-[25%] min-[601px]:w-[160px] min-[1025px]:w-auto'
         value={kierunekSortowania}
         onChange={(e) => {
           setKierunekSortowania(e.target.value);
@@ -106,7 +105,7 @@ return (
         <option value='malejaco'>Malejąco</option>
       </select>
     </div>
-    <ul className="flex flex-row flex-wrap gap-5 justify-center list-none pt-[15px] max-[600px]:gap-3 px-[10px]">
+    <ul className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-5 list-none pt-[15px] max-[600px]:gap-5 px-[40px]">
       {czyLaduje && <li>Dane się ładują</li>}
       {!czyLaduje && blad && <li>Dane się nie załadowały</li>}
       {!czyLaduje && !blad && przefiltrowaneKsiazki.length === 0 && (
@@ -124,7 +123,8 @@ return (
 }
 function BookCard(props){
 return(
-  <li className="w-[220px] shrink-0 min-h-[200px] bg-[var(--kolor-kafelka)] p-[15px] box-border rounded-[15px] mt-[20px]  max-[600px]:flex-[0_0_calc((100%-12px)/2)]  ">
+  <li tabIndex={0}
+   className="hover:shadow-lg dark:hover:shadow-[0_0_15px_var(--kolor-info)] focus-visible:ring-2 focus-visible:ring-red-500  min-h-[200px] bg-[var(--kolor-kafelka)] p-[15px] box-border rounded-[15px] mt-[20px]  ">
     <h2>{props.ksiazka.tytul}</h2>
         <p className='book-info'>{props.ksiazka.autor}</p>
         <p className='book-info'>{props.ksiazka.rok}</p>
